@@ -105,9 +105,9 @@ go-store-frontend/
 |---|---|---|
 | ![Checkout](docs/screenshots/08-checkout.jpg) | ![Pedido](docs/screenshots/09-pedido.jpg) | ![Login](docs/screenshots/10-login.jpg) |
 
-| Móvil | Swagger |
-|---|---|
-| ![Móvil](docs/screenshots/11-movil.jpg) | ![Swagger](docs/screenshots/12-swagger.jpg) |
+| Swagger (API) |
+|---|
+| ![Swagger](docs/screenshots/11-swagger.jpg) |
 
 ## 🧪 Verificado end-to-end
 
