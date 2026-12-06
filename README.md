@@ -2,7 +2,7 @@
 
 Frontend de una tienda de objetos hechos a mano, conectado a una **API REST en Go +
 PostgreSQL**. Es la parte visual del sistema; el backend vive en
-[go-store-api](https://github.com/Sebas580/go-store-api).
+[go-store-api](https://github.com/Segar-devs/go-store-api).
 
 Diseño editorial (papel, tinta y cuero), animaciones orquestadas y flujo de compra real.
 
@@ -139,7 +139,7 @@ y documentados en **Swagger**.
 ### 1. Backend
 
 ```powershell
-git clone https://github.com/Sebas580/go-store-api
+git clone https://github.com/Segar-devs/go-store-api
 cd go-store-api
 # Crea .env con DB_HOST, DB_PORT, DB_USER, DB_PASSWORD, DB_NAME, JWT_SECRET
 go run ./cmd/api
@@ -158,7 +158,7 @@ Crea 5 categorías y 10 productos.
 ### 3. Frontend
 
 ```powershell
-git clone https://github.com/Sebas580/go-store-web
+git clone https://github.com/Segar-devs/go-store-web
 cd go-store-web
 python serve.py
 ```
@@ -266,5 +266,5 @@ go-store-web/
 
 ## 🔗 Repositorios relacionados
 
-- **Backend:** <https://github.com/Sebas580/go-store-api>
+- **Backend:** <https://github.com/Segar-devs/go-store-api>
 - **Swagger local:** <http://localhost:8080/swagger>
