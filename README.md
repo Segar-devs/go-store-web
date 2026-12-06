@@ -1,5 +1,7 @@
 # Go Store — Web
 
+**[English](README.md)** · [Español](README.es.md)
+
 **Storefront that talks to the Go Store API.** Catalog, search, login, cart, checkout
 and reviews, built with plain HTML, CSS and JavaScript — no framework, no build step.
 
@@ -67,8 +69,6 @@ Open `http://localhost:8765`. The API URL is configured in `js`/`config`.
 Backend: **[go-store-api](https://github.com/Segar-devs/go-store-api)**
 
 ---
-
-[English](README.md) | [Español](README.es.md)
 
 ## License
 
