@@ -1,4 +1,4 @@
-﻿# Tienda — Frontend (HTML/CSS/JS + API Go)
+# Tienda — Frontend (HTML/CSS/JS + API Go)
 
 Frontend de una tienda de objetos hechos a mano, conectado a una **API REST en Go +
 PostgreSQL**. Es la parte visual del sistema; el backend vive en
@@ -268,3 +268,9 @@ go-store-web/
 
 - **Backend:** <https://github.com/Segar-devs/go-store-api>
 - **Swagger local:** <http://localhost:8080/swagger>
+
+---
+
+## 📄 Licencia
+
+MIT © 2026 Segar Devs. Consulta [LICENSE](LICENSE).
