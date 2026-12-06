@@ -105,9 +105,19 @@ go-store-frontend/
 |---|---|---|
 | ![Checkout](docs/screenshots/08-checkout.jpg) | ![Pedido](docs/screenshots/09-pedido.jpg) | ![Login](docs/screenshots/10-login.jpg) |
 
-| Swagger (API) |
-|---|
-| ![Swagger](docs/screenshots/11-swagger.jpg) |
+### Swagger · todas las APIs
+
+| Health | Auth | Categories |
+|---|---|---|
+| ![Health](docs/screenshots/12-swagger-health.jpg) | ![Auth](docs/screenshots/13-swagger-auth.jpg) | ![Categories](docs/screenshots/14-swagger-categories.jpg) |
+
+| Products | Cart | Orders |
+|---|---|---|
+| ![Products](docs/screenshots/15-swagger-products.jpg) | ![Cart](docs/screenshots/16-swagger-cart.jpg) | ![Orders](docs/screenshots/17-swagger-orders.jpg) |
+
+| Reviews | Vista general |
+|---|---|
+| ![Reviews](docs/screenshots/18-swagger-reviews.jpg) | ![Swagger](docs/screenshots/11-swagger.jpg) |
 
 ## 🧪 Verificado end-to-end
 
