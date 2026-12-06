@@ -1,4 +1,4 @@
-# Tienda · Frontend (conectado al backend Go)
+﻿# Tienda · Frontend (conectado al backend Go)
 
 Frontend de e-commerce conectado a una **API REST en Go + PostgreSQL**. Diseño editorial
 (papel, tinta y cuero), con animaciones orquestadas y flujo de compra real.
@@ -111,4 +111,4 @@ go-store-frontend/
 
 ## 🔗 Backend
 
-El backend vive en `../go-store` (Go + Gin + GORM + PostgreSQL, JWT, tests).
+API en Go: **https://github.com/Sebas580/go-store-api** (Gin + GORM + PostgreSQL, JWT, tests).
