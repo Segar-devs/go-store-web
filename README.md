@@ -93,13 +93,21 @@ go-store-frontend/
 
 ## 🖼️ Capturas
 
-| Portada | Detalle + reseñas |
-|---|---|
-| ![Portada](docs/screenshots/15-hero-api.png) | ![Detalle](docs/screenshots/11-product-api.png) |
-
-| Carrito | Checkout | Pedidos |
+| Portada | Catálogo | Búsqueda |
 |---|---|---|
-| ![Carrito](docs/screenshots/12-cart-api.png) | ![Checkout](docs/screenshots/17-checkout-api.png) | ![Pedidos](docs/screenshots/18-orders-shipping.png) |
+| ![Portada](docs/screenshots/01-portada.jpg) | ![Catálogo](docs/screenshots/02-catalogo.jpg) | ![Búsqueda](docs/screenshots/03-busqueda.jpg) |
+
+| Producto | Reseñas | Carrito |
+|---|---|---|
+| ![Producto](docs/screenshots/05-producto.jpg) | ![Reseñas](docs/screenshots/06-resenas.jpg) | ![Carrito](docs/screenshots/07-carrito.jpg) |
+
+| Checkout | Pedido | Login |
+|---|---|---|
+| ![Checkout](docs/screenshots/08-checkout.jpg) | ![Pedido](docs/screenshots/09-pedido.jpg) | ![Login](docs/screenshots/10-login.jpg) |
+
+| Móvil | Swagger |
+|---|---|
+| ![Móvil](docs/screenshots/11-movil.jpg) | ![Swagger](docs/screenshots/12-swagger.jpg) |
 
 ## 🧪 Verificado end-to-end
 
